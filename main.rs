@@ -1,7 +1,6 @@
+use rand::prelude::*;
 use std::cmp::Ordering;
 use std::io;
-
-use rand::prelude::*;
 
 fn main() {
     println!("Guess the number!");
